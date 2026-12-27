@@ -1,0 +1,35 @@
+{
+  "1": {
+    "customer_id": 9275277619,
+    "customer_name": "salomov",
+    "customer_username": null,
+    "customer_tag": "username yo'q",
+    "cat": "gifts",
+    "idx": 0,
+    "recipient_id": 9275277619,
+    "recipient_tag": "salomov",
+    "status": "new"
+  },
+  "2": {
+    "customer_id": 9275277619,
+    "customer_name": "salomov",
+    "customer_username": null,
+    "customer_tag": "username yo'q",
+    "cat": "stars",
+    "idx": 0,
+    "recipient_id": 9275277619,
+    "recipient_tag": "salomov",
+    "status": "done"
+  },
+  "3": {
+    "customer_id": 9275277619,
+    "customer_name": "salomov",
+    "customer_username": null,
+    "customer_tag": "username yo'q",
+    "cat": "gifts",
+    "idx": 0,
+    "recipient_id": 9085597757,
+    "recipient_tag": "@salomovusa",
+    "status": "uncertain"
+  }
+}
